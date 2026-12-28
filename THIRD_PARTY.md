@@ -1,0 +1,6 @@
+# Third-party acknowledgments
+
+- The NTU annotation converter in [tools/prepare_ntu_annotations.py](tools/prepare_ntu_annotations.py) adapts the [PYSKL](https://github.com/kennymckormick/pyskl) NTU preprocessing logic. This version accepts local skeleton directories and exclusion lists and writes separate annotation files for NTU60 and NTU120. See [the PYSKL license](tools/LICENSE-PYSKL).
+- The rotation helpers in [mobilestgcn/data.py](mobilestgcn/data.py) come from the BlockGCN data augmentation implementation. We apply the rotation to temporally sampled coordinates. See [BlockGCN](https://openaccess.thecvf.com/content/CVPR2024/papers/Zhou_BlockGCN_Redefine_Topology_Awareness_for_Skeleton-Based_Action_Recognition_CVPR_2024_paper.pdf) and [its license](tools/LICENSE-BlockGCN).
+- [Joint Mixing Data Augmentation](https://dl.acm.org/doi/10.1145/3700878) motivates the spatial and temporal mixing in [mobilestgcn/jmda.py](mobilestgcn/jmda.py). This implementation tracks observation masks and label contributions, then rebuilds bones and joint motion from mixed joint coordinates.
+- NTU RGB+D and NTU RGB+D 120 are distributed separately by the dataset providers. Obtain the skeleton data and missing-sample lists directly from them. The release contains no dataset records or teacher artifacts.

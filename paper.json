@@ -1,0 +1,282 @@
+{
+  "NTU60_XSub/B0": {
+    "top1": "89.63",
+    "top5": "98.47",
+    "samples": 16487,
+    "seed": 4096,
+    "teachers": [
+      "blockgcn",
+      "efficientgcn_b4_sg"
+    ],
+    "track": "ema_medium",
+    "epoch": 140,
+    "sha256": "225f22ae270608b51ce56a69186ec7dcc31674335898d1cef10ba248a2cea9bd",
+    "workers": 4
+  },
+  "NTU60_XSub/B1": {
+    "top1": "89.78",
+    "top5": "98.48",
+    "samples": 16487,
+    "seed": 4096,
+    "teachers": [
+      "efficientgcn_b0",
+      "efficientgcn_b4_sg"
+    ],
+    "track": "online",
+    "epoch": 140,
+    "sha256": "f064d9fa935ed8831f85a4ba4442cfdc6602fc447ddd184381b2ebc0591524f8",
+    "workers": 2
+  },
+  "NTU60_XSub/B2": {
+    "top1": "89.93",
+    "top5": "98.43",
+    "samples": 16487,
+    "seed": 4096,
+    "teachers": [
+      "blockgcn",
+      "efficientgcn_b4_sg"
+    ],
+    "track": "online",
+    "epoch": 140,
+    "sha256": "dedcea2dab369199d9dbe650f8ecceb97b3f8ce236d0c647cfd86f1dca8ac7d7",
+    "workers": 2
+  },
+  "NTU60_XSub/B3": {
+    "top1": "90.12",
+    "top5": "98.51",
+    "samples": 16487,
+    "seed": 4096,
+    "teachers": [
+      "efficientgcn_b0",
+      "efficientgcn_b4_sg"
+    ],
+    "track": "ema_medium",
+    "epoch": 140,
+    "sha256": "b604b51a96a584b7cc49d9d1343e496c177c399fcb936d253f0bb7197903a4d3",
+    "workers": 2
+  },
+  "NTU60_XSub/B4": {
+    "top1": "90.25",
+    "top5": "98.54",
+    "samples": 16487,
+    "seed": 4096,
+    "teachers": [
+      "lightgcn_v1",
+      "blockgcn"
+    ],
+    "track": "online",
+    "epoch": 140,
+    "sha256": "49a525f7fbd52e1a94e4d8dac2f5f87aa8d7f4a4cbfa683b3536b74a1b3e9af5",
+    "workers": 4
+  },
+  "NTU60_XView/B0": {
+    "top1": "93.45",
+    "top5": "99.26",
+    "samples": 18932,
+    "seed": 4096,
+    "teachers": [
+      "efficientgcn_b0",
+      "efficientgcn_b4"
+    ],
+    "track": "ema_medium",
+    "epoch": 140,
+    "sha256": "52eb7fec1929ed64822c13b44389f19de170436b52913bd64a30d3575188891b",
+    "workers": 4
+  },
+  "NTU60_XView/B1": {
+    "top1": "93.59",
+    "top5": "99.29",
+    "samples": 18932,
+    "seed": 4096,
+    "teachers": [
+      "efficientgcn_b0",
+      "efficientgcn_b4"
+    ],
+    "track": "ema_medium",
+    "epoch": 140,
+    "sha256": "0c4a60a55905d119901766512f13a7f9831cd9505af8d1e88f32767074d47730",
+    "workers": 4
+  },
+  "NTU60_XView/B2": {
+    "top1": "93.50",
+    "top5": "99.29",
+    "samples": 18932,
+    "seed": 4096,
+    "teachers": [
+      "efficientgcn_b0",
+      "efficientgcn_b4"
+    ],
+    "track": "online",
+    "epoch": 140,
+    "sha256": "95f4c601e21ce36cc8188e70be4d99e17978a1a1ef0fa04ead6d19d2bb5fb887",
+    "workers": 4
+  },
+  "NTU60_XView/B3": {
+    "top1": "93.93",
+    "top5": "99.32",
+    "samples": 18932,
+    "seed": 4096,
+    "teachers": [
+      "efficientgcn_b0",
+      "efficientgcn_b4"
+    ],
+    "track": "ema_medium",
+    "epoch": 135,
+    "sha256": "4707ac6be5a660434907905daa3184bff2ae1653491b037dcccea6f08cd687a5",
+    "workers": 4
+  },
+  "NTU60_XView/B4": {
+    "top1": "94.18",
+    "top5": "99.32",
+    "samples": 18932,
+    "seed": 4096,
+    "teachers": [
+      "efficientgcn_b0",
+      "efficientgcn_b4"
+    ],
+    "track": "ema_medium",
+    "epoch": 140,
+    "sha256": "6351aa603452e68d82a8bcac698d8b2ce48e715a43d1ce8501f9eef825f33750",
+    "workers": 4
+  },
+  "NTU120_XSub/B0": {
+    "top1": "83.64",
+    "top5": "97.19",
+    "samples": 50919,
+    "seed": 777,
+    "teachers": [
+      "efficientgcn_b0",
+      "efficientgcn_b4_sg"
+    ],
+    "track": "ema_medium",
+    "epoch": 139,
+    "sha256": "a33e054160d9e2e4c82b84f45c287cc73ea03bd1f1c7413d379ec6e4eaed71ca",
+    "workers": 4
+  },
+  "NTU120_XSub/B1": {
+    "top1": "84.16",
+    "top5": "97.31",
+    "samples": 50919,
+    "seed": 777,
+    "teachers": [
+      "efficientgcn_b0",
+      "efficientgcn_b4_sg"
+    ],
+    "track": "ema_medium",
+    "epoch": 140,
+    "sha256": "04192e4bb7933cd2b07fb7ff9f2b26cd049ddeae66e34894b4e9b4516e8103b1",
+    "workers": 4
+  },
+  "NTU120_XSub/B2": {
+    "top1": "84.07",
+    "top5": "97.35",
+    "samples": 50919,
+    "seed": 777,
+    "teachers": [
+      "efficientgcn_b0",
+      "efficientgcn_b4_sg"
+    ],
+    "track": "ema_medium",
+    "epoch": 140,
+    "sha256": "f0b367a990fabed56cd77adcb23cd9e46820850f4031f1b0cfe3db8061f556b0",
+    "workers": 4
+  },
+  "NTU120_XSub/B3": {
+    "top1": "84.91",
+    "top5": "97.43",
+    "samples": 50919,
+    "seed": 777,
+    "teachers": [
+      "efficientgcn_b0",
+      "efficientgcn_b4_sg"
+    ],
+    "track": "ema_medium",
+    "epoch": 138,
+    "sha256": "30bda9d4260387f9f3ca5b14ac76e7005d6ae7e4bc9a4ef167a641c180738f36",
+    "workers": 4
+  },
+  "NTU120_XSub/B4": {
+    "top1": "84.97",
+    "top5": "97.48",
+    "samples": 50919,
+    "seed": 777,
+    "teachers": [
+      "efficientgcn_b0",
+      "efficientgcn_b4_sg"
+    ],
+    "track": "online",
+    "epoch": 139,
+    "sha256": "6b4c4d557c3bbd30e9f7ff79d57e3c0f5a1a3b87c20615c2ae4c1f71b5b343aa",
+    "workers": 4
+  },
+  "NTU120_XSet/B0": {
+    "top1": "84.30",
+    "top5": "96.68",
+    "samples": 59477,
+    "seed": 17,
+    "teachers": [
+      "efficientgcn_b0_sg",
+      "efficientgcn_b4_sg"
+    ],
+    "track": "online",
+    "epoch": 135,
+    "sha256": "9c8b72d7ec17b8250dd21ff0c342453a57cbc8f6ff9fccb2679f006fb8c8ba4a",
+    "workers": 4
+  },
+  "NTU120_XSet/B1": {
+    "top1": "84.20",
+    "top5": "96.82",
+    "samples": 59477,
+    "seed": 17,
+    "teachers": [
+      "efficientgcn_b0_sg",
+      "efficientgcn_b4_sg"
+    ],
+    "track": "online",
+    "epoch": 130,
+    "sha256": "769f25bb7e02018dc38d72450c9d00dcb0b3062d92b5e92f5fc117cd68d2fad2",
+    "workers": 4
+  },
+  "NTU120_XSet/B2": {
+    "top1": "85.01",
+    "top5": "96.93",
+    "samples": 59477,
+    "seed": 17,
+    "teachers": [
+      "efficientgcn_b0_sg",
+      "efficientgcn_b4_sg"
+    ],
+    "track": "online",
+    "epoch": 135,
+    "sha256": "41317d3c9d091fe6f1dd0b5893d103e47af090cef88e0a2ae0268c73eb23caea",
+    "workers": 4
+  },
+  "NTU120_XSet/B3": {
+    "top1": "85.38",
+    "top5": "97.00",
+    "samples": 59477,
+    "seed": 17,
+    "teachers": [
+      "efficientgcn_b0_sg",
+      "efficientgcn_b4_sg"
+    ],
+    "track": "online",
+    "epoch": 135,
+    "sha256": "206b12ad43504f89b89ff6a03071c8c84c3071c4643df5df607b9b1f1488e817",
+    "workers": 4
+  },
+  "NTU120_XSet/B4": {
+    "top1": "85.59",
+    "top5": "97.11",
+    "samples": 59477,
+    "seed": 17,
+    "teachers": [
+      "efficientgcn_b0_sg",
+      "efficientgcn_b4_sg"
+    ],
+    "track": "ema_medium",
+    "epoch": 140,
+    "sha256": "e05d95f7f7ce95745235501d00a295ce4f3e8a86053c16853a61f07682101ca8",
+    "workers": 4
+  }
+}
